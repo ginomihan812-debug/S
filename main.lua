@@ -10017,7 +10017,7 @@ end)
 
 local H={
 {
-Title="继续",
+Title="Cancel",
 Variant="Secondary",
 Callback=function()
 av.IsShowed=false
@@ -14944,11 +14944,11 @@ J=true
 
 aw:Dialog{
 
-Title="Close Window",
-Content="Do you want to close this window? You will not be able to open it again.",
+Title="关闭银狼脚本",
+Content="继续游玩银狼脚本",
 Buttons={
 {
-Title="Cancel",
+Title="继续",
 
 Callback=function()
 J=false
