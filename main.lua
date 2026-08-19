@@ -14944,8 +14944,8 @@ J=true
 
 aw:Dialog{
 
-Title="关闭银狼脚本",
-Content="继续游玩银狼脚本",
+Title="银狼脚本",
+Content="作者YL",
 Buttons={
 {
 Title="继续",
@@ -14956,7 +14956,7 @@ end,
 Variant="Secondary",
 },
 {
-Title="Close Window",
+Title="关闭",
 
 Callback=function()
 J=false
